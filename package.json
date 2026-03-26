@@ -1,0 +1,14 @@
+{
+  "name": "etb-monitor-webhook",
+  "version": "1.0.0",
+  "description": "Webhook receiver for Pokemon Center ETB alerts",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.0"
+  }
+}
